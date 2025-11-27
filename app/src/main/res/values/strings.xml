@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartBully</string>
+    <string name="accessibility_service_description">Monitors chat messages to detect cyberbullying, harassment, and toxic language in real-time. Your privacy is protected - all data is processed securely on your device.</string>
+    <string name="notification_channel_name">Cyberbullying Alerts</string>
+    <string name="notification_channel_description">Alerts for detected cyberbullying or harassment</string>
+</resources>
