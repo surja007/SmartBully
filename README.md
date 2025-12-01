@@ -129,10 +129,6 @@ Borderline cases (0.4-0.6) sent to cloud LLM for enhanced classification
 ./gradlew connectedAndroidTest
 ```
 
-## License
-
-This project is for educational and safety purposes. Ensure compliance with local privacy laws and obtain proper consent before deployment.
-
 ## Contributing
 
 Contributions welcome! Please ensure:
